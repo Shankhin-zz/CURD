@@ -174,22 +174,22 @@ admin.site.register(Student)
 </form>
 {% endblock %}
 ```
-``````
-```
-```
+
+
 ## OUTPUT
-```Create```
+
 <img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/b298922e-e300-4161-b940-2f41dd1d9749" />
 
-```Read```
+
 <img width="1024" height="680" alt="image" src="https://github.com/user-attachments/assets/399067ea-cc8e-43b8-aac5-527b5dd6f5eb" />
 
-```Update```
+
 <img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/123e361a-2854-420c-80e9-3bae1754dd47" />
 
 
-```delete```
-<img width="1024" height="680" alt="image" src="https://github.com/user-attachments/assets/bb84f0be-a803-47e5-8c4c-ee05f4c39412" />
+
+<img width="1024" height="680" alt="image" src="https://github.com/user-attachments/assets/489c0917-6813-4d22-b26d-dcf1231867ea" />
+
 
 ## RESULT
 
